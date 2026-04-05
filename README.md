@@ -59,8 +59,8 @@ finance-backend/
 ### 1. Clone and Install
 
 ```bash
-git clone <your-repo-url>
-cd finance-backend
+git clone https://github.com/itsabhay1/Finance-Data-Processing-and-Access-Control-Backend.git
+cd Finance-Data-Processing-and-Access-Control-Backend
 npm install
 ```
 
